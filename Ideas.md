@@ -1,3 +1,4 @@
+- Support for tests: https://github.com/jjb/ruby-clock/issues/38
 - Support clockfile.rb (lowercase with the extension)
 - Explore behavior of shutdown when shell commands are running
   - https://github.com/jjb/ruby-clock/commit/300de3f621bd72fcd106a12500b8c3055545329d
